@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+}
+
+header a {
+  display: inline-block;
+  margin: 44px 23px;
+  font-weight: 600;
+  font-size: 24px;
+  text-decoration: none;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #989d9c;
+  text-transform: uppercase;
+}
+
+header a:hover {
+  color: #5748c8;
+  transition: all 0.3s ease;
+}
+
+header button {
+  width: 130px;
+  height: 41px;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  background: #665ae1;
+  border-radius: 20.5px;
+  border: none;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+header button:hover {
+  background: #5748c8;
+  transition: all 0.3s ease;
+}
+
+/* // MAIN  */
+
+main {
+  position: relative;
+  width: 90%;
+  margin: 0 auto;
+}
+
+section {
+  display: inline-block;
+}
+
+section.section-img {
+  width: 40%;
+  height: 500px;
+  margin: 100px auto 0 auto;
+}
+
+img {
+  width: 100%;
+}
+
+section.section-text {
+  width: 40%;
+  position: absolute;
+  top: 20%;
+  right: 15%;
+}
+
+h1 {
+  width: 7em;
+  font-size: 100px;
+  font-weight: 900;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: #515151;
+}
+
+h1 span {
+  font-weight: 500;
+  font-size: 58px;
+  text-transform: capitalize;
+}
+
+p {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: #848484;
+  margin-top: 32px;
+}
+
+button.btn-main {
+  width: 239px;
+  height: 64px;
+  border-radius: 50px;
+  background: #adff00;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #000000;
+  border: none;
+  margin-top: 65px;
+  cursor: pointer;
+}
+
+button.btn-main:hover {
+  background: #85e600;
+  transition: all 0.3s ease;
+}
